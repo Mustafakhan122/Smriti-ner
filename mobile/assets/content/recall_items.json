@@ -1,0 +1,10 @@
+[
+  {"id": "bell", "label": "Morning Bell", "icon": "🔔", "spoken_cue": "A gentle morning bell ringing"},
+  {"id": "kettle", "label": "Tea Kettle", "icon": "🫖", "spoken_cue": "A warm kettle pouring tea"},
+  {"id": "apple", "label": "Red Apple", "icon": "🍎", "spoken_cue": "Fresh red apple in a basket"},
+  {"id": "flower", "label": "Garden Flower", "icon": "🌸", "spoken_cue": "Soft blooming garden flower"},
+  {"id": "book", "label": "Story Book", "icon": "📖", "spoken_cue": "An open family photo book"},
+  {"id": "watch", "label": "Wrist Watch", "icon": "⌚", "spoken_cue": "A ticking morning watch"},
+  {"id": "glass_water", "label": "Glass of Water", "icon": "🥛", "spoken_cue": "A cool glass of drinking water"},
+  {"id": "umbrella", "label": "Rain Umbrella", "icon": "☂️", "spoken_cue": "An umbrella for rainy afternoons"}
+]

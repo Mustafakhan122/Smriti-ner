@@ -1,0 +1,12 @@
+[
+  {"id": "tea_cup", "label": "Tea Cup", "icon": "☕", "category": "household"},
+  {"id": "mango", "label": "Mango", "icon": "🥭", "category": "fruit"},
+  {"id": "flower", "label": "Lotus / Flower", "icon": "🪷", "category": "flower"},
+  {"id": "rice_bowl", "label": "Rice Bowl", "icon": "🍚", "category": "household"},
+  {"id": "umbrella", "label": "Umbrella", "icon": "☂️", "category": "daily_use"},
+  {"id": "elephant", "label": "Elephant", "icon": "🐘", "category": "animal"},
+  {"id": "banana", "label": "Banana", "icon": "🍌", "category": "fruit"},
+  {"id": "boat", "label": "River Boat", "icon": "⛵", "category": "local"},
+  {"id": "lamp", "label": "Evening Lamp", "icon": "🪔", "category": "household"},
+  {"id": "bird", "label": "Songbird", "icon": "🐦", "category": "animal"}
+]

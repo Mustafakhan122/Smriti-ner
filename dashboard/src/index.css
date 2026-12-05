@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.high-contrast {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+.high-contrast .hc-card {
+  background-color: #111111 !important;
+  border-color: #facc15 !important;
+  color: #ffffff !important;
+}

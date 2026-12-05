@@ -1,0 +1,33 @@
+{
+  "en": [
+    {"word": "APPLE", "hint": "A sweet red or green fruit", "difficulty": "BEGINNER"},
+    {"word": "RIVER", "hint": "Flowing water like the Brahmaputra", "difficulty": "BEGINNER"},
+    {"word": "TEA", "hint": "Warm morning drink", "difficulty": "BEGINNER"},
+    {"word": "FLOWER", "hint": "Blooms in the garden", "difficulty": "INTERMEDIATE"},
+    {"word": "BAMBOO", "hint": "Tall green plant used in crafts", "difficulty": "INTERMEDIATE"},
+    {"word": "MORNING", "hint": "Start of the day", "difficulty": "INTERMEDIATE"},
+    {"word": "FAMILY", "hint": "People who love and care for us", "difficulty": "ADVANCED"},
+    {"word": "LANTERN", "hint": "Gives light in the evening", "difficulty": "ADVANCED"}
+  ],
+  "as": [
+    {"word": "চাহ", "hint": "ৰাতিপুৱাৰ গৰম পানীয় (Tea)", "difficulty": "BEGINNER"},
+    {"word": "ফুল", "hint": "বাগিচাত ফুলা ধুনীয়া বস্তু (Flower)", "difficulty": "BEGINNER"},
+    {"word": "নদী", "hint": "পানী বৈ থকা ঠাই (River)", "difficulty": "BEGINNER"},
+    {"word": "আম", "hint": "মিঠা ফল (Mango)", "difficulty": "INTERMEDIATE"},
+    {"word": "বাঁহ", "hint": "দৈনন্দিন কামত ব্যৱহৃত গছ (Bamboo)", "difficulty": "INTERMEDIATE"},
+    {"word": "পৰিয়াল", "hint": "ঘৰৰ আপোন মানুহ (Family)", "difficulty": "ADVANCED"}
+  ],
+  "bn": [
+    {"word": "আম", "hint": "গ্রীষ্মের মিষ্টি ফল (Mango)", "difficulty": "BEGINNER"},
+    {"word": "চা", "hint": "সকালের গরম পানীয় (Tea)", "difficulty": "BEGINNER"},
+    {"word": "ফুল", "hint": "বাগানে ফোটে (Flower)", "difficulty": "BEGINNER"},
+    {"word": "নদী", "hint": "বয়ে চলা জলধারা (River)", "difficulty": "INTERMEDIATE"},
+    {"word": "পরিবার", "hint": "বাড়ির প্রিয়জন (Family)", "difficulty": "ADVANCED"}
+  ],
+  "mni": [
+    {"word": "চাহ", "hint": "অয়ুক্কী চা (Tea)", "difficulty": "BEGINNER"},
+    {"word": "লৈ", "hint": "ইঙখোলগী লৈ (Flower)", "difficulty": "BEGINNER"},
+    {"word": "তুরেল", "hint": "ঈশিং চেনবা মফম (River)", "difficulty": "INTERMEDIATE"},
+    {"word": "ইমুং", "hint": "নুংশিবা ইমুং (Family)", "difficulty": "ADVANCED"}
+  ]
+}

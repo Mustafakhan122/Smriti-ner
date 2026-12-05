@@ -1,0 +1,59 @@
+name: SmritiNER CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  backend-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install backend dependencies
+        run: pip install -r backend/requirements.txt
+      - name: Run pytest
+        run: pytest backend/tests -v
+
+  dashboard-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install dashboard dependencies
+        working-directory: dashboard
+        run: npm ci
+      - name: Typecheck and test dashboard
+        working-directory: dashboard
+        run: npm run lint && npm test && npm run build
+
+  flutter-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: "3.24.0"
+          channel: "stable"
+      - name: Install Flutter packages
+        working-directory: mobile
+        run: flutter pub get
+      - name: Analyze and test Flutter app
+        working-directory: mobile
+        run: flutter analyze && flutter test
+
+  docker-build:
+    runs-on: ubuntu-latest
+    needs: [backend-tests, dashboard-tests]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build backend image
+        run: docker build -t smritiner-backend ./backend
+      - name: Build dashboard image
+        run: docker build -t smritiner-dashboard ./dashboard
